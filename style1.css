@@ -1,0 +1,327 @@
+*{
+    margin:  0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(0, 0, 25);
+    color: white;
+}
+
+header{
+    position: relative;
+    background-image: url("bg.jpeg");
+    background-size: cover;
+    background-position: center ;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 100%;
+}
+header .box{
+    position: absolute;
+    top: 0;
+    height: 80vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.75 ;
+}
+nav{
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    position: relative;
+    z-index: 10;
+}
+
+.logo{
+    width: 150px;
+    z-index: 10;
+}
+.nav-button{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.languageselect{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background: rgba(22,22,22,0.7);
+}
+.lang-icon{
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.languageselect select{
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+.btn{
+    width: 8vw;
+    padding: 5px 17px;
+    background-color: rgba(23, 23, 23, 0.5);
+    color: white;
+    border-color: white;
+}
+.btn-sign{
+    border-radius: 2px;
+    border-style: solid;
+    background-color: red;
+    color: white;
+    border: 4px ;
+    padding: 5px 19px;
+}
+.content{
+    display: flex;
+    max-width: 40vw;
+    height: 100%;
+    margin: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 10;
+    position: relative;
+}
+.content> :nth-child(1){
+    font-size: 56px;
+    font-weight: 750px;
+    text-align: center;
+    margin: 0px 0px 16px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+.content> :nth-child(2){
+    font-weight: bolder;
+    text-align: center;
+    margin: 0px 0px 10px;
+    font-size: 22px;
+}
+.content> :nth-child(3){
+    text-align: center;
+    margin: 0px 0px 10px;
+    font-size: 17px;
+    font-family: sans-serif;
+}
+.search{
+    display: flex;
+    gap: 2px;
+    
+}
+.btn-start{
+    background-color: red;
+    color: white;
+    padding: 10px 30px 10px 16px;   
+    border: 4px;
+    text-align: left;
+    font-size: 25px;
+}
+.content input{
+    padding: 5px 125px 8px 16px;
+    border-radius: 4px;
+    background-color: rgba(25, 25, 25, 0.5);
+}
+.container{
+    height: 500px;
+    max-width: 1200px;
+    margin-top: 30px;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    
+}
+.section-title{
+    font-size: 25px;
+    font-family:Arial, Helvetica, sans-serif ;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color:aliceblue;
+}
+.slider{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+.slider::-webkit-scrollbar{
+    display: none;
+}
+.card{
+    position: relative;
+    flex: 0 0 auto;
+    height:270px;
+    width:200px;
+    scroll-snap-align: start;
+    border-radius: 8px;
+    padding: 15px 10px;
+    transition: transform 0.3s ease , box-shadow ease;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+.card:hover{
+    transform: scale(1.05);
+    z-index :5;
+    box-shadow: rgba(255, 255, 255, 0.2);
+}
+.number{
+    position: absolute;
+    bottom :15px;
+    left: -5px;
+    font-size: 100px;
+    font-weight: 700;
+    color: black;
+    -webkit-text-stroke: 1px white;
+    font-family :sans-serif ;
+}
+.container2{
+    max-width: 1200px;
+    margin-top: -130px;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    height: 350px;
+    width: 80vw;
+    overflow: hidden;
+}
+
+.section{
+    display: flex;
+    gap: 15px;
+    height: 350px;
+}
+
+.card2{
+    height: 290px;
+    width: 20vw ;
+    flex: 10px 10px 10px 10px;
+    border-radius: 18px;
+    padding: 15px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg , #1e1e3f 50% , #220222 100%)  
+}
+.card2 h3{
+   font-size: 1.3rem;
+}
+.card2 p{
+    color: rgba(255, 255, 255, 0.7);
+}
+.smallimg{
+    position: relative;
+    left: 160px;
+    top: 10px
+}
+.container3{
+    margin-top: 30px;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    height: 640px;
+    width: 80vw;
+}
+.questionbox{
+    background-color: rgb(44, 44, 44);
+    width : 80vw;
+    margin: 10px auto;
+}
+.faq{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 22px;
+    font-weight: 400;
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.questionbox:hover {
+    background-color: #484848;
+}
+.content2{
+    width: 80vw;
+    margin: auto;
+    text-align: center;
+}
+.content2 p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: center ;
+    margin: 0px 0px 18px ;
+}
+.content2 .search{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+#search input{
+    font-size: 1.2rem;
+    padding: 5px 350px 8px 16px;
+    border-radius: 4px;
+    background-color: rgba(25, 25, 25, 0.5);
+    color: rgba(23, 23, 23, 0.5);
+}
+#search .btn-start{
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 8px 35px 8px 20px;
+}
+footer{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 70px;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    height: 640px;
+    width: 80vw;
+}
+.call{
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+}
+.call a{
+    color: rgba(255, 255, 255, 0.7);
+}
+.foot-grid{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    column-gap : 100px;
+    row-gap: 20px;
+}
+.foot{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+}
+.foot a{
+    color: rgba(255, 255, 255, 0.7);
+    padding-top: 20px;
+}
+footer p{
+    color: rgba(255, 255, 255, 0.7);
+    padding-top: 30px;
+}
+#para{
+    font-size: 0.8rem;
+    padding-top: 50px;
+}
+#para a{
+    color: rgb(68 , 142 , 244);
+    margin-bottom: 10px;
+}
